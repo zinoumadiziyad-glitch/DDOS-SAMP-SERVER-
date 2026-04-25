@@ -1,1 +1,4 @@
-# DDOS-SAMP-SERVER-
+IP: 
+PORT: 
+N/Y:
+PORT:
